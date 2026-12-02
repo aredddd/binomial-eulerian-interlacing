@@ -21,6 +21,12 @@ Haglund and Zhang (2019) proved that Ã_n has only real zeros. Whether Ã_n inte
 was listed as open on P. Alexandersson's page of open problems on real-rooted polynomials
 (accessed 2026-11-30).
 
+**Correction (2026-12-02).** The result is not new. Strict interlacing of consecutive binomial
+Eulerian polynomials had already been proved and formalized in Lean in the RealRooted repository
+on 2026-10-13 (pull request 1685, https://github.com/PerAlexandersson/RealRooted/pull/1685,
+theorem `HaglundZhang.binomialEulerianPolynomial_strictInterl_succ`). The present note is a later,
+independent proof by a different method; priority belongs to that work.
+
 For real-rooted polynomials f, g with positive leading coefficients and zeros
 α_1 ≥ α_2 ≥ … (of f), β_1 ≥ β_2 ≥ … (of g), write **f ≪ g** if deg g − deg f ∈ {0, 1} and
 
